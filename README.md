@@ -11,7 +11,7 @@ This project demonstrates using javascript api and leaflet
 1. Clone the repository:
 ~~~bash
 git clone https://github.com/Usa-bunny/Mapty.git
-cd Guest-number-game
+cd Mapty
 ~~~
 2. Open `index.html` in your browser.
 
